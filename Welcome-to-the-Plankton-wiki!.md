@@ -1,5 +1,3 @@
-# Welcome to the Plankton wiki!
-
 This wiki is dedicated to sharing **open, consolidated and anonymized data on our user needs**.
 
 Our users are primarily maritime robotics researchers, academics as well as industrials.
